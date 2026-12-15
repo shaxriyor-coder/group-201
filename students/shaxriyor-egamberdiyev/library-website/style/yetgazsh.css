@@ -1,29 +1,42 @@
-
 *{
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: antiquewhite;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
-.yetgazb-b{
-    background-color: rgb(238, 230, 189);
-    height:100vh; 
+.kkli{
+    margin-top: 80px;
+    width: 85%;
+    height: 50%;
+   
 }
 
-.body{
-    padding: 60px 80px;
 
-}   
-    table {
-  width: 100%;
-  border-collapse: collapse;
-  border-radius: 12px;
-  overflow: hidden;
-  margin-top: 25px; 
+.tble {
+    background-color: aliceblue;
+    border-collapse: collapse;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-top: 20px;
+    width: 100%;
+    height: 100%;
 }
 
-th {
-  background-color: #15603e; /* Rasmdagi to'q yashil rang */
-  color: #ffffff;            /* Oq matn */
-  text-align: left;          /* So'zlarni chapga tekislaydi */
-  padding: 16px 24px;        /* Katak ichini kengaytiradi */
+.tble th, .tble td {
+    padding: 12px;
+    text-align  : left;
+    border: 1px solid rgb(167, 159, 167);
 }
+
+.tble th {
+    background-color: #25650a;
+    color: white;
+}
+
+
+
