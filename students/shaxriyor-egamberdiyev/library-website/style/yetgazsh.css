@@ -1,0 +1,29 @@
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.yetgazb-b{
+    background-color: rgb(238, 230, 189);
+    height:100vh; 
+}
+
+.body{
+    padding: 60px 80px;
+
+}   
+    table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 12px;
+  overflow: hidden;
+  margin-top: 25px; 
+}
+
+th {
+  background-color: #15603e; /* Rasmdagi to'q yashil rang */
+  color: #ffffff;            /* Oq matn */
+  text-align: left;          /* So'zlarni chapga tekislaydi */
+  padding: 16px 24px;        /* Katak ichini kengaytiradi */
+}

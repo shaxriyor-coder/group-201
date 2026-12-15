@@ -1,0 +1,72 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+.bodyy{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(19, 17, 17, 0.187);
+    width: 100%;
+    height: 100vh;
+}
+
+.cal-body{
+    padding: 100px;
+    width: 45%;
+    height: 80%;
+    background-color: rgb(255, 255, 255);
+    border-radius: 100px;
+
+
+}
+
+.display{
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-end;
+    width: 100%;
+    height: 25%;
+    background-color: rgb(196, 82, 82);
+    border-radius: 30px;
+    font-size: 100px;
+    padding: 20px;
+    }
+
+
+.buttons{
+    display: grid;
+    grid-template-columns: repeat(4 , 1fr);
+    gap: 32px;
+    padding: 20px;
+
+}
+
+.btn {
+    height: 220px; /* Mana shu qator qatorlarni (row) baland qiladi */
+    font-size: 120px;
+    border-radius: 30px;
+    border: none;
+    background-color: #eff1f5;
+    cursor: pointer;
+}
+
+
+.btn-ass{
+    background-color: red;
+    border-radius: 30px;
+    font-size: 120px;
+
+}
+.btn-teng{
+    display: grid;
+    grid-column: span 2;
+    border-radius: 20px;
+    font-size: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
